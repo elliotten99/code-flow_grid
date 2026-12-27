@@ -1,0 +1,35 @@
+name: 设计或制作任务
+description: 拆出一个可以独立验收的改动。适用于玩法、剧情、关卡、美术、音效和工程。
+title: "[任务] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 玩家会看到什么变化？
+      description: 用一句话写出场景和结果。工具改动可写对协作者的帮助。
+      placeholder: 交单前选中一组棋子时，能预览其余棋子顺流补位后的落点。
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: 涉及范围和分工
+      description: 填关卡、关联设计、要改的目录或资源、明确不改的部分。共享场景与预制件请写当前编辑人。
+      placeholder: 只改 Assets/FlowGrid/Presentation 下的落点预览，沿用 Core 返回的结果。主场景由一人接入。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 怎样算完成？
+      description: 一条写一个可重复的操作和预期结果，区分离线脚本和需要本机 Unity 的检查。
+      placeholder: |
+        - [ ] 关卡母表的参考解通过离线复算。
+        - [ ] 在 Unity 中取消选组后预览消失，棋子位置和行动次数不变。
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: 依赖和待确认事项
+      description: 可填前置 Issue 编号、授权范围、缺少的素材或需要设计者裁定的分歧。只引用允许共享的内容。

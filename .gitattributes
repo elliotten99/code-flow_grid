@@ -1,0 +1,33 @@
+# 每台参与工作的电脑先安装 Git LFS，再执行 git lfs install。
+# 首次加入源素材前先提交本文件。已有克隆在项目根执行 git lfs pull。
+# 不能用 LFS 时先不要提交下面列出的源素材，也不要将指针当成源文件。
+* text=auto
+*.cs text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.shader text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=lf
+
+# Unity 开启 Force Text。普通场景、预制件和导入元数据保留可读差异。
+*.[uU][nN][iI][tT][yY] -filter text diff merge eol=lf
+*.[pP][rR][eE][fF][aA][bB] -filter text diff merge eol=lf
+*.[mM][eE][tT][aA] -filter text diff merge eol=lf
+*.[pP][nN][gG] -filter -text -diff -merge
+*.jpg -text -diff -merge
+*.jpeg -text -diff -merge
+
+# 编辑源文件与无损音频。不要给文件夹整体设置 LFS。
+*.[pP][sS][dD] filter=lfs diff=lfs merge=lfs -text
+*.[pP][sS][bB] filter=lfs diff=lfs merge=lfs -text
+*.[kK][rR][aA] filter=lfs diff=lfs merge=lfs -text
+*.[bB][lL][eE][nN][dD] filter=lfs diff=lfs merge=lfs -text
+*.[wW][aA][vV] filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF][fF] filter=lfs diff=lfs merge=lfs -text
+*.[fF][lL][aA][cC] filter=lfs diff=lfs merge=lfs -text

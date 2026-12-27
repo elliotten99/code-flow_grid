@@ -1,0 +1,32 @@
+name: Design checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: design-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    name: flowgrid-design
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          lfs: false
+      - name: Check Python
+        run: python3 -c 'import sys; print(sys.version); assert sys.version_info >= (3, 10)'
+      - name: Replay 30 levels and 11 alternatives
+        run: python3 Tools/check_levels.py
+      - name: Reject invalid solutions
+        run: python3 Tools/test_invalid.py
+      - name: Check the final duel
+        run: python3 Tools/check_duel.py
+      - name: Check chapter connections
+        run: python3 Tools/check_routes.py

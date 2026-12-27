@@ -1,0 +1,871 @@
+[
+  {
+    "n": 6,
+    "board": "PBGPGBBGOGOBOOG",
+    "hand": "NR",
+    "queues": [
+      "T",
+      "L"
+    ],
+    "draw": "PDPDRDNCCP",
+    "fill": "GBPBGGPGBPPPGOBGGGGGGBGOBGPPPBGGGOOOOGPBPBPOPOOG",
+    "turns": [
+      {
+        "moves": [
+          [
+            "N",
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          0,
+          5,
+          6
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "L",
+            "group": [
+              0,
+              5,
+              6
+            ]
+          }
+        ],
+        "points": 3,
+        "after": "GBPPGGOGGPOBOOG"
+      }
+    ],
+    "title": "首次分流",
+    "goal": "任意交一单",
+    "branch": "通往 07 乙线",
+    "turnLimit": 1,
+    "id": "06B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 7,
+    "board": "PGBOPGPGPBPGPPO",
+    "hand": "DD",
+    "queues": [
+      "T",
+      "L"
+    ],
+    "draw": "CDDNCPDRNR",
+    "fill": "BBPGGPOBGBGPPPPPPPOOOBOGOOOPBGGOOPPGBGPOPOBPGBOB",
+    "turns": [
+      {
+        "moves": [
+          [
+            "D",
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            "D",
+            [
+              7,
+              13
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          2,
+          7,
+          8
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "L",
+            "group": [
+              2,
+              7,
+              8
+            ]
+          }
+        ],
+        "points": 3,
+        "after": "BBPPGGBBPOPGPGO"
+      }
+    ],
+    "title": "两处缺口",
+    "goal": "交乙列小弯",
+    "branch": "从 06 乙线进入",
+    "turnLimit": 1,
+    "id": "07B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 12,
+    "board": "PBGBPBBOPBGGPPO",
+    "hand": "PC",
+    "queues": [
+      "S",
+      "T"
+    ],
+    "draw": "CPCCPPPRPN",
+    "fill": "GGOPBGBOOGBBOPPBPBPGGOPPPOGGGPOGOPPPBGPGPBGGPGOB",
+    "turns": [
+      {
+        "moves": [
+          [
+            "P",
+            [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ],
+          [
+            "C",
+            [
+              1,
+              6,
+              11
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          5,
+          6,
+          7,
+          11
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "T",
+            "group": [
+              5,
+              6,
+              7,
+              11
+            ]
+          }
+        ],
+        "points": 4,
+        "after": "GGOPPPPBGGOGPPO"
+      }
+    ],
+    "title": "两种四分",
+    "goal": "任意交一单",
+    "branch": "通往 13 乙线",
+    "turnLimit": 1,
+    "id": "12B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 13,
+    "board": "BPPPBPPPPOGBGBO",
+    "hand": "C",
+    "queues": [
+      "S",
+      "LV"
+    ],
+    "draw": "PPCCDCPPRR",
+    "fill": "PGGGGPOOOPPBGBPGPPGPPBGOOGPBPBBBBBGPOPPBBGGOPBOO",
+    "turns": [
+      {
+        "moves": [],
+        "lane": 1,
+        "group": [
+          2,
+          7,
+          8
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "L",
+            "group": [
+              2,
+              7,
+              8
+            ]
+          },
+          {
+            "lane": 1,
+            "shape": "V",
+            "group": [
+              3,
+              8,
+              13
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "PGGGGPOPPPPGBGO"
+      }
+    ],
+    "title": "留给水流",
+    "goal": "一次交出两波",
+    "branch": "从 12 乙线进入",
+    "turnLimit": 1,
+    "id": "13B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 18,
+    "board": "BOGBPOPPGBPGPPB",
+    "hand": "RD",
+    "queues": [
+      "HL",
+      "VH"
+    ],
+    "draw": "PDRDCRPPPC",
+    "fill": "PPGBGOGOPGGBBBGPPGGOGGOOPPBBPBPPOPPBGOGOOGBPGPOG",
+    "turns": [
+      {
+        "moves": [
+          [
+            "D",
+            [
+              7,
+              11
+            ]
+          ],
+          [
+            "R",
+            [
+              12,
+              13,
+              8,
+              7
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          2,
+          7,
+          12
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "V",
+            "group": [
+              2,
+              7,
+              12
+            ]
+          },
+          {
+            "lane": 1,
+            "shape": "H",
+            "group": [
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "PPGBGPBOBOBPPOB"
+      }
+    ],
+    "title": "两种九分",
+    "goal": "一次交出两波",
+    "branch": "通往 20 乙线",
+    "turnLimit": 1,
+    "id": "18B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 20,
+    "board": "OGBOOBGGPPGGBGO",
+    "hand": "C",
+    "queues": [
+      "L",
+      "X"
+    ],
+    "draw": "PPDDPNCDND",
+    "fill": "POGBPGOPOBPGPOPOOOGOGGGGGGOGPOGOPOPBPOOBPOOBBOOP",
+    "turns": [
+      {
+        "moves": [],
+        "lane": 1,
+        "group": [
+          1,
+          7,
+          13
+        ],
+        "switch": true,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "X",
+            "group": [
+              1,
+              7,
+              13
+            ]
+          },
+          {
+            "lane": 0,
+            "shape": "L",
+            "group": [
+              3,
+              8,
+              9
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "POGBPGPPBGBGGBO"
+      }
+    ],
+    "title": "第一次改道",
+    "goal": "改道并接上第二波",
+    "branch": "从 18 乙线进入",
+    "turnLimit": 1,
+    "id": "20B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 24,
+    "board": "GBBBOOPBGPOBPPB",
+    "hand": "NC",
+    "queues": [
+      "HL",
+      "VH"
+    ],
+    "draw": "PPDRNCCCRN",
+    "fill": "BGGBPPBOPBGPOOOGPOOOBOOOGGOPOGBOGPPPBPGPBOOOOGOB",
+    "turns": [
+      {
+        "moves": [
+          [
+            "N",
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            "C",
+            [
+              13,
+              8,
+              3
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          1,
+          6,
+          11
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "V",
+            "group": [
+              1,
+              6,
+              11
+            ]
+          },
+          {
+            "lane": 1,
+            "shape": "H",
+            "group": [
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "BGGBPOGBGPOOPBB"
+      }
+    ],
+    "title": "同分异路",
+    "goal": "一次交出两波",
+    "branch": "通往 25 乙线",
+    "turnLimit": 1,
+    "id": "24B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 24,
+    "board": "GBBBOOPBGPOBPPB",
+    "hand": "NC",
+    "queues": [
+      "HL",
+      "VH"
+    ],
+    "draw": "PPDRNCCCRN",
+    "fill": "BGGBPPBOPBGPOOOGPOOOBOOOGGOPOGBOGPPPBPGPBOOOOGOB",
+    "turns": [
+      {
+        "moves": [
+          [
+            "N",
+            [
+              6,
+              11
+            ]
+          ]
+        ],
+        "lane": 0,
+        "group": [
+          11,
+          12,
+          13
+        ],
+        "switch": true,
+        "waves": [
+          {
+            "lane": 0,
+            "shape": "H",
+            "group": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "lane": 1,
+            "shape": "V",
+            "group": [
+              4,
+              9,
+              14
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "BGGBPPOBGPGBBOO"
+      }
+    ],
+    "title": "同分异路",
+    "goal": "一次交出两波",
+    "branch": "通往 25 双线",
+    "turnLimit": 1,
+    "id": "24C",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 25,
+    "board": "GBBBBOBGBPBBOBP",
+    "hand": "RD",
+    "queues": [
+      "H",
+      "VH"
+    ],
+    "draw": "CNCRDDCPNR",
+    "fill": "POBGOBPPOOOGBGPBPGOBOOOOBOBBGBPOBBPGGGGBOGPGBGOG",
+    "turns": [
+      {
+        "moves": [
+          [
+            "D",
+            [
+              1,
+              7
+            ]
+          ],
+          [
+            "R",
+            [
+              5,
+              6,
+              11,
+              10
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          3,
+          8,
+          13
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "V",
+            "group": [
+              3,
+              8,
+              13
+            ]
+          },
+          {
+            "lane": 1,
+            "shape": "H",
+            "group": [
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "points": 9,
+        "after": "POBGOBBGGBPBOOP"
+      },
+      {
+        "moves": [
+          [
+            "C",
+            [
+              11,
+              6,
+              1
+            ]
+          ],
+          [
+            "N",
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "lane": 0,
+        "group": [
+          11,
+          12,
+          13
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 0,
+            "shape": "H",
+            "group": [
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "points": 3,
+        "after": "PPOPBGBOBGGBBPP"
+      }
+    ],
+    "title": "接上一局",
+    "goal": "两回合内交三单",
+    "branch": "从 24 乙线进入",
+    "turnLimit": 2,
+    "id": "25B",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 25,
+    "board": "GGGOGBBBBPBGOGG",
+    "hand": "NC",
+    "queues": [
+      "LH",
+      "T"
+    ],
+    "draw": "PPDCNDRDDC",
+    "fill": "BGBOOGOBBOOPBPPGPGGPOPOPGGGGOPOPGBOOOGBGGGOGOOOG",
+    "turns": [
+      {
+        "moves": [
+          [
+            "N",
+            [
+              10,
+              11
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          5,
+          6,
+          7,
+          11
+        ],
+        "switch": true,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "T",
+            "group": [
+              5,
+              6,
+              7,
+              11
+            ]
+          },
+          {
+            "lane": 0,
+            "shape": "L",
+            "group": [
+              8,
+              13,
+              14
+            ]
+          }
+        ],
+        "points": 10,
+        "after": "BGBOOOGGOGGPBGO"
+      },
+      {
+        "moves": [
+          [
+            "P",
+            [
+              9,
+              8,
+              7,
+              6,
+              5
+            ]
+          ],
+          [
+            "C",
+            [
+              3,
+              8,
+              13
+            ]
+          ]
+        ],
+        "lane": 0,
+        "group": [
+          7,
+          8,
+          9
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 0,
+            "shape": "H",
+            "group": [
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "points": 3,
+        "after": "BBOBGGGOGBGPBGO"
+      }
+    ],
+    "title": "接上一局",
+    "goal": "两回合内交三单",
+    "branch": "从 24 双线进入",
+    "turnLimit": 2,
+    "id": "25C",
+    "ruleVersion": "0.2"
+  },
+  {
+    "n": 30,
+    "board": "BOOOOGPPBGGOGBP",
+    "hand": "PC",
+    "queues": [
+      "HVLS",
+      "LT"
+    ],
+    "draw": "RNCNPCDNPN",
+    "fill": "OPGOGPOBPBOGGBGPGBBOBBPOBPBGBBBPBBBPPOGOOBOPBBGB",
+    "turns": [
+      {
+        "moves": [
+          [
+            "C",
+            [
+              11,
+              6,
+              1
+            ]
+          ],
+          [
+            "P",
+            [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "lane": -1,
+        "group": [],
+        "switch": false,
+        "waves": [],
+        "points": 0,
+        "after": "BPOOOGGOPBGOGBP"
+      },
+      {
+        "moves": [
+          [
+            "R",
+            [
+              6,
+              7,
+              12,
+              11
+            ]
+          ],
+          [
+            "N",
+            [
+              8,
+              9
+            ]
+          ]
+        ],
+        "lane": 0,
+        "group": [
+          2,
+          3,
+          4
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 0,
+            "shape": "H",
+            "group": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "lane": 0,
+            "shape": "V",
+            "group": [
+              4,
+              9,
+              14
+            ]
+          },
+          {
+            "lane": 0,
+            "shape": "L",
+            "group": [
+              6,
+              11,
+              12
+            ]
+          }
+        ],
+        "points": 18,
+        "after": "OPGOGBPBOPBOGOB"
+      },
+      {
+        "moves": [
+          [
+            "C",
+            [
+              10,
+              5,
+              0
+            ]
+          ],
+          [
+            "N",
+            [
+              6,
+              7
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          0,
+          5,
+          6
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "L",
+            "group": [
+              0,
+              5,
+              6
+            ]
+          }
+        ],
+        "points": 3,
+        "after": "BOGPGPOPGOOOGOB"
+      },
+      {
+        "moves": [
+          [
+            "P",
+            [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ],
+          [
+            "C",
+            [
+              11,
+              6,
+              1
+            ]
+          ]
+        ],
+        "lane": 1,
+        "group": [
+          5,
+          6,
+          7,
+          11
+        ],
+        "switch": false,
+        "waves": [
+          {
+            "lane": 1,
+            "shape": "T",
+            "group": [
+              5,
+              6,
+              7,
+              11
+            ]
+          }
+        ],
+        "points": 4,
+        "after": "GBGPBGGPGPPOGOB"
+      }
+    ],
+    "title": "最后一个位置",
+    "goal": "前三回合四单含一次三连，第四回合再交一单",
+    "branch": "终局 · 乙列丁字",
+    "turnLimit": 4,
+    "id": "30B",
+    "ruleVersion": "0.2",
+    "finalGate": {
+      "unlockTurn": 4,
+      "holdTailOfEachLane": 1,
+      "finalWaveLimit": 1
+    }
+  }
+]

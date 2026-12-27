@@ -1,0 +1,48 @@
+name: 缺陷或规则偏差
+description: 报告实际表现与预期不符的情况。一次只报一个可定位的问题。
+title: "[缺陷] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 在哪个版本发现？
+      description: 填系统、提交短编号或构建版本、运行方式。编辑器问题补充完整 Unity 版本号。
+      placeholder: Windows 11，提交 abc1234，编辑器 Play 模式
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何重现？
+      description: 从进入模式开始。写明关卡或种子、回合、牌序、格位、订单列、改道选择及重现次数，未知项可留空。
+      placeholder: |
+        1. 从关卡选择进入第 24 关。
+        2. 写下所用动作、起止格位、首单和是否改道。
+        3. 写下异常出现在哪一波，跳过演出能否重现。
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际发生了什么？
+      description: 写明分数、盘面、各波实际交单列、记录分支、画面或报错。附图前去掉私人路径和账号信息。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果和依据
+      description: 可引用关卡母表、已确认的设计或上一个正常版本。无法判断时说明疑问。
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 影响到什么程度？
+      options:
+        - 无法启动、存档损坏或进度丢失
+        - 无法继续或结算错误
+        - 能继续但操作、画面或声音异常
+        - 文字或小问题
+    validations:
+      required: true
